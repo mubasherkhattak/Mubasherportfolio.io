@@ -15,6 +15,35 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    /* Standalone certifications section */
+    .mk-certifications-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .mk-certification-card {
+      min-height: 125px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 24px;
+    }
+    .mk-certification-name {
+      font-family: Manrope, sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    @media (max-width: 900px) {
+      .mk-certifications-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .mk-certifications-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 
 <body>
@@ -28,6 +57,7 @@
         <li><a href="#home" class="active">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#resume">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#portfolio">Projects</a></li>
         <li><a href="#testimonials">Reviews</a></li>
@@ -280,27 +310,27 @@
      </article>
     </div>
 
-    <!-- Professional Certifications: separate section, not an education timeline item -->
-    <div class="mk-column-head mk-certifications-head">
-      <span class="mk-eyebrow">Professional development</span>
-      <h3>Professional Certifications</h3>
-      <p>Industry courses and credentials supporting my technical skills.</p>
-    </div>
-
-    <div class="mk-timeline mk-certifications-timeline">
-     <article class="mk-card mk-timeline-item mk-reveal">
-       <div class="mk-cert-list">
-        <div class="mk-cert"><span>1 Million Prompters – dub.ai</span><span>2026</span></div>
-        <div class="mk-cert"><span>Google AI Essentials</span><span>2024</span></div>
-        <div class="mk-cert"><span>IBM Data Analytics</span><span>2023</span></div>
-        <div class="mk-cert"><span>Google IT Support</span><span>2023</span></div>
-        <div class="mk-cert"><span>Oracle Database Foundations</span><span>2021</span></div>
-        <div class="mk-cert"><span>Front-End Web UI Frameworks and Tools: Bootstrap 4 (Coursera)</span><span>2019</span></div>
-        <div class="mk-cert"><span>UNDP UX/UI Design</span><span>2019</span></div>
-       </div>
-     </article>
-    </div>
    </div>
+  </div>
+ </div>
+</section>
+
+<!-- Professional Certifications: standalone full-width portfolio section -->
+<section class="mk-section" id="certifications">
+ <div class="mk-container">
+  <div class="mk-section-head mk-reveal">
+    <span class="mk-eyebrow">Professional development</span>
+    <h2>Professional <span class="mk-gradient">Certifications</span></h2>
+    <p>Industry courses and credentials supporting my technical skills.</p>
+  </div>
+  <div class="mk-certifications-grid">
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">1 Million Prompters – dub.ai</div><span class="mk-date">2026</span></article>
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">Google AI Essentials</div><span class="mk-date">2024</span></article>
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">IBM Data Analytics</div><span class="mk-date">2023</span></article>
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">Google IT Support</div><span class="mk-date">2023</span></article>
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">Oracle Database Foundations</div><span class="mk-date">2021</span></article>
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">Front-End Web UI Frameworks and Tools: Bootstrap 4 (Coursera)</div><span class="mk-date">2019</span></article>
+   <article class="mk-card mk-certification-card mk-reveal"><div class="mk-certification-name">UNDP UX/UI Design</div><span class="mk-date">2019</span></article>
   </div>
  </div>
 </section>
